@@ -1,0 +1,143 @@
+section{
+	display: flex;
+}
+nav{
+	float: left;
+	width: 15%;
+	
+	padding: 20px;
+
+}
+nav ul{
+	list-style-type: none;
+	padding: 20px;
+}
+nav ul li a{
+	text-decoration: none;
+	color: black;
+	padding: 20px;
+	line-height: 50px;
+	font-size: 20px;
+}
+.main{
+	float: left;
+	width: 85%;
+	padding: 20px;
+	background-color:#F5F5F9;
+
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+form input{
+	padding: 10px;
+	border: 1px solid grey;
+	float: left;
+	width: 75%;
+	cursor: pointer;
+	box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+	border-radius: 10px;
+}
+
+.one .first,.one .second{
+	border: 1px solid #ccc;
+	display: flex;
+	background: white;
+	box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+	border-radius: 10px;
+}
+.one {
+	display: flex;
+	justify-content: space-between;
+}
+
+.twothree{
+	display: flex;
+	justify-content: space-between;
+}
+
+.fivesix{
+	display:flex;
+	justify-content: space-between;
+}
+.eightnine{
+	display: flex;
+	justify-content: space-between;
+}
+
+table td{
+	text-align: center;
+	line-height: 40px;
+	border-bottom: 1px solid rgb(188, 188, 188);
+	padding: 7px;
+}
+table{
+	padding:10px;
+	border: none;
+}
+table th{
+	border-bottom: 1px solid rgb(188, 188, 188);
+	padding: 7px;
+	line-height: 40px;
+}
+
+.Products{
+	width: 96%;
+	background: white;
+	border: 1px solid #ccc;
+	box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+	border-radius: 10px;
+}
+
+.product{
+	width: 95%;
+}
+
+
+.cancelled{
+	color: rgba(125, 123, 123,0.9);
+}
+
+.paid{
+	color: rgba(33, 206, 33,0.9);
+}
+
+.failed{
+	color: rgba(241, 67, 27,0.9);
+}
+
+.pending{
+	color: rgba(247, 216, 18, 0.9)
+}
+
+.delivered button{
+	background-color: #cdf9c9;
+	color:#28d71f;
+	border: none;
+	border-radius: 5px;
+}
+
+.outfordel button{
+	background-color: #dbd9ea;
+	color:#7375e2; 
+	border:none; 
+	border-radius:5px;
+}
+
+.dispatched button{
+	background-color: #f9f6bb;
+	color:#facf12; 
+	border:none; 
+	border-radius:5px;
+}
+
+.dblue{
+	color:#6062E9;
+}
+
+.cust td{
+	text-align: left;
+}
+

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CategoryList</title>
+<link rel="stylesheet" href="css/dashboardstyle.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+	.nav{
+	border: none; 
+	background: none;
+	font-family: Trebuchet MS;
+}
+.nav:hover{
+	border-radius: 10px;
+	background: #d3d3e2; 
+	width: 200px;
+	font-family: Trebuchet MS;
+}
+</style>
+</head>
+
+<body style="font-family: Trebuchet MS;">
+<section>
+
+    <nav>
+        <center><a href="index.html"><img src="images/handcraftedlogo.png" width="250px"></a></center>	
+        <ul>
+        
+        <li><button class="nav"><a href="dashboard.html">Dashboard</a></button></li>
+        
+        <li><details>
+        <summary>
+        <a href="#">Products</a>
+        </summary>
+        <ul style="font-size:10px;">
+        <li><button class="nav"><a href="productlist.html" style="font-size:15px;">Product List</a></button></li>
+        <li><button class="nav"><a href="addproduct.html" style="font-size:15px;">Add Product</a></button></li>
+        <li><button class="nav"><a href="categorylist.html" style="font-size:15px;">Category List</a></button></li>
+        </ul>
+        </details></li>
+        
+        <li><details>
+        <summary>
+        <a href="#">Orders</a>
+        </summary>
+        <ul>
+        <li><button class="nav"><a href="orderlist.html" style="font-size:15px;">Order List</a></button></li>
+        <li><button class="nav"><a href="#" style="font-size:15px;">Order Details</a></button></li>
+        </ul>
+        </details></li>
+        
+        <li>
+        <button class="nav" ><a href="customer.html">Customers</a></button>
+        </li>
+        
+        <li><a href="#">Manage Reviews</a></li>
+        <li><a href="#">Referrals</a></li>
+        <li><a href="#">Settings</a></li>
+        </ul>
+        </nav>
+
+<div class="main">
+<form>
+<input type="text" placeholder="Search..." name="search">
+
+</input>
+</form>
+&nbsp &nbsp <i class="fa fa-globe" style="font-size:25px; opacity: 0.8"></i>
+&nbsp <i class="fa fa-sun-o" style="font-size:25px; opacity: 0.8"></i>
+&nbsp <i class="fa fa-cube" style="font-size:25px; opacity: 0.8"></i>
+&nbsp <i class="fa fa-bell" style="font-size:25px; opacity: 0.8"></i>
+&nbsp &nbsp <i class="fa fa-user-circle" style="font-size:30px; opacity: 0.8"></i>
+<br><br><br>
+<div class="Products">
+<br><br>
+<div class="searchpro" style="display: flex; justify-content: space-between;">
+    <div>
+    &nbsp &nbsp &nbsp <input type="text" placeholder="Search Category..." style="padding: 10px; width: 300px; border: 1px solid gray; border-radius: 10px;">
+    </div> 
+    <div>
+    <button style="background: #696CFF; color: white;font-size: 17px; border: none; border-radius: 10px; padding: 10px;"><a href="addproduct.html" style="text-decoration: none; color: white;"> +Add Category </a></button>&nbsp &nbsp &nbsp 
+    </div>
+</div>
+<br>
+<hr style="border-top:rgb(65, 65, 65);">
+<center>
+<table class="product">
+    <tr>
+        <th style="5%"><input type="checkbox"></th>
+        <th style="45%">CATEGORY</th>
+        <th style="20%">TOTAL PRODUCTS</th>
+        <th style="20%">TOTAL EARNINGS</th>
+        <th style="10%">ACTION</th>
+    </tr>
+    <tr>
+        <td><input type="checkbox"></td>
+        <td>Crafts</td>
+        <td>8</td>
+        <td>₹1,00,000</td>
+        <td><i class="fa fa-ellipsis-v"></i></td>
+    </tr>
+    <tr>
+        <td><input type="checkbox"></td>
+        <td>Home Decor</td>
+        <td>8</td>
+        <td>₹90,000</td>
+        <td><i class="fa fa-ellipsis-v"></i></td>
+    </tr>
+    <tr>
+        <td><input type="checkbox"></td>
+        <td>Jewellery</td>
+        <td>8</td>
+        <td>₹45,000</td>
+        <td><i class="fa fa-ellipsis-v"></i></td>
+    </tr>
+    <tr>
+        <td><input type="checkbox"></td>
+        <td>Spiritual</td>
+        <td>8</td>
+        <td>₹85,000</td>
+        <td><i class="fa fa-ellipsis-v"></i></td>
+    </tr>
+    <tr>
+        <td><input type="checkbox"></td>
+        <td>Wall Decor</td>
+        <td>8</td>
+        <td>₹50,000</td>
+        <td><i class="fa fa-ellipsis-v"></i></td>
+    </tr>
+    <tr>
+        <td><input type="checkbox"></td>
+        <td>Accessories</td>
+        <td>8</td>
+        <td>₹60,000</td>
+        <td><i class="fa fa-ellipsis-v"></i></td>
+    </tr>
+
+    
+    
+</table>
+</center>
+</div>
+</div>
+</section>
+</body>
+</html>

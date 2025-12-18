@@ -1,0 +1,125 @@
+
+.top{
+	height: 25px;
+	font-size: 15px;
+	background-color: #752D42;
+	color: white;	
+	font-family: monospace;
+	text-align: center;
+}
+.logobar{
+	background-color: #FCF1E9;
+	display: flex;
+	justify-content: space-between;
+}
+.SearchBar input{
+     height: 30px;
+     width: 550px;
+     border-radius: 10px;
+     background-image: url('https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-5.png');
+     background-position: 25px 25px;
+     background-repeat: no-repeat;
+}
+.icons{
+	justify-content: space-evenly;
+}
+.navbar{
+	display: flex;
+	justify-content: center;
+	box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+}
+.navbar ul li{
+	display: inline;
+	list-style-type: none;
+	justify-content: space-evenly;
+}
+.navbar ul li a{
+	text-decoration: none;
+	color: black;
+	font-size: 17px;
+	padding: 20px;
+}
+.roboto-light {
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+.icons-cont{
+	display: flex;
+	gap: 1.5rem;
+	padding-top: 2rem;
+	padding-bottom: 2rem;
+}
+
+.icons-cont .icons{
+	background: #fff;
+	padding: 2rem;
+	display: flex;
+	align-items: center;
+	flex: 1 1 25rem;
+}
+
+.icons-container .icons img{
+	height: 3rem;
+	margin-right: 2rem;
+}
+
+.icons-container .icons h3{
+	color: #333;
+	padding-bottom: .5rem;
+	font-size: 25px;
+}
+
+.icons-container .icons span{
+	color: #555;
+	font-size: 1.3rem;
+}
+
+.work-sans{
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.loved{
+background-image: url("images/greenbg.png");
+justify-content: center;
+align-items: center;
+}
+.love{
+	display:flex;
+	justify-content: space-evenly;
+}
+.bestsellers{
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.button{
+	background-color: #752D42;
+	color: white;
+	padding: 10px;
+	width: 100%;
+	font-size: 20px;
+	border: none;
+}
+
+.footer{
+	background-color: #752D42;
+	display: flex;
+	justify-content: space-between;
+}
+
+.footer p a{
+	color: white;
+	text-decoration: none;
+	font-family: Trebuchet MS;
+}
+.footer p{
+	font-family: Trebuchet MS;
+	color: white;
+}
+.productimg:hover{
+	width: 310px;
+	height: 435px;
+}

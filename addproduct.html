@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AddProduct</title>
+<link rel="stylesheet" href="css/dashboardstyle.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+	.nav{
+	border: none; 
+	background: none;
+	font-family: Trebuchet MS;
+}
+.nav:hover{
+	border-radius: 10px;
+	background: #d3d3e2; 
+	width: 200px;
+	font-family: Trebuchet MS;
+}
+</style>
+</head>
+
+<body style="font-family: Trebuchet MS;">
+<section>
+
+    <nav>
+        <center><a href="index.html"><img src="images/handcraftedlogo.png" width="250px"></a></center>	
+        <ul>
+        
+        <li><button class="nav"><a href="dashboard.html">Dashboard</a></button></li>
+        
+        <li><details>
+        <summary>
+        <a href="#">Products</a>
+        </summary>
+        <ul style="font-size:10px;">
+        <li><button class="nav"><a href="productlist.html" style="font-size:15px;">Product List</a></button></li>
+        <li><button class="nav"><a href="addproduct.html" style="font-size:15px;">Add Product</a></button></li>
+        <li><button class="nav"><a href="categorylist.html" style="font-size:15px;">Category List</a></button></li>
+        </ul>
+        </details></li>
+        
+        <li><details>
+        <summary>
+        <a href="#">Orders</a>
+        </summary>
+        <ul>
+        <li><button class="nav"><a href="orderlist.html" style="font-size:15px;">Order List</a></button></li>
+        <li><button class="nav"><a href="#" style="font-size:15px;">Order Details</a></button></li>
+        </ul>
+        </details></li>
+        
+        <li>
+        <button class="nav" ><a href="customer.html">Customers</a></button>
+        </li>
+        
+        <li><a href="#">Manage Reviews</a></li>
+        <li><a href="#">Referrals</a></li>
+        <li><a href="#">Settings</a></li>
+        </ul>
+        </nav>
+
+<div class="main">
+<form>
+<input type="text" placeholder="Search..." name="search">
+
+</input>
+</form>
+&nbsp &nbsp <i class="fa fa-globe" style="font-size:25px; opacity: 0.8"></i>
+&nbsp <i class="fa fa-sun-o" style="font-size:25px; opacity: 0.8"></i>
+&nbsp <i class="fa fa-cube" style="font-size:25px; opacity: 0.8"></i>
+&nbsp <i class="fa fa-bell" style="font-size:25px; opacity: 0.8"></i>
+&nbsp &nbsp <i class="fa fa-user-circle" style="font-size:30px; opacity: 0.8"></i>
+<br><br><br>
+<h1>&nbsp &nbsp Add a new Product</h1>
+<p>&nbsp &nbsp &nbsp &nbsp Orders placed across your store</p>
+<div class="Products" style="color:rgb(69, 68, 68)">
+<h2>&nbsp &nbsp Product information</h2>
+<br>
+<div style="display: flex;">
+<div>
+<span><p style="font-size: 17px;">&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp Name: </label></span>
+    &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp<input placeholder="Product title" style="width: 550px; padding: 8px; border-radius: 10px; border: 1px solid gray;">
+<br><br>
+<span><p style="font-size: 17px;" for="Category">&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp Category: </label></span>
+    &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp <select style="width: 570px; padding: 8px; border-radius: 10px; border: 1px solid gray;">
+        <option name="Category">Select Category</option>
+        <option name="Category">Crafts</option>
+        <option name="Category">Home Decor</option>
+        <option name="Category">Jewellery</option>
+        <option name="Category">Spiritual</option>
+        <option name="Category">Wall Decor</option>
+    </select>
+    <br>
+    <br>
+
+    <span><p style="font-size: 17px;" for="Vendor">&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp Vendor: </label></span>
+        &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp<select style="width: 570px; padding: 8px; border-radius: 10px; border: 1px solid gray;">
+            <option name="Vendor">Select Vendor</option>
+            <option name="Vendor">Vendor1</option>
+        </select>
+    <br><br>
+        <span><p style="font-size: 17px;">&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp Base Price: </label></span>
+            &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp <input placeholder="Product title" style="width: 550px; padding: 8px; border-radius: 10px; border: 1px solid gray;">
+    <br><br>
+            <span><p style="font-size: 17px;">&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp Discounted Price: </label></span>
+            &nbsp &nbsp<input placeholder="Product title" style="width: 550px; padding: 8px; border-radius: 10px; border: 1px solid gray;">
+</div>
+&nbsp &nbsp &nbsp &nbsp <img src="https://cdn-icons-png.flaticon.com/512/9638/9638352.png" width="300px;" height="310px;">
+</div>
+    <br><br>
+    <p style="font-size: 17px;">&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp Product Description: </p>
+    &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp <textarea style="width: 1000px; padding: 8px; border-radius: 10px; border: 1px solid gray; height: 300px;"></textarea>
+    <br><br>
+    
+</div>
+</div>
+</section>
+</body>
+</html>
